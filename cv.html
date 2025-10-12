@@ -1,17 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en"> 
 <head>
-    <meta charset="utf*8">
+    <meta charset="utf*8"/> 
+    <!-- this is for Arabic alphabets -->
+    <!-- this is for Arabic alphabets 
+     this is for Arabic alphabets 
+     -->
     <title>Ghada-CV</title>
+    <meta name="description" content="this is my updated CV"/>
+    <style>
+        body {
+            background-color: lightblue;
+        }
+    </style>
 </head>
 <body>
     <h1> Ghada Alhamdo-CV</h1>
     <p><b>Contact:</b> <br>
         <b>Address:</b> Syria-Raqqa <br>
-        <b>Email</b> <a href="mailto:ghada.alhamdoo@gamil.com">ghada.alhamdoo@gamil.com</a> ?<a href="www.linkedin.com/in/ghada-al-hamdo-052a55231
+        <b>Email</b> <a href="mailto:ghada.alhamdoo@gmail.com">ghada.alhamdoo@gamil.com</a> ?<a href="www.linkedin.com/in/ghada-al-hamdo-052a55231
 
-"> linkedin</a>
+"> linkedin</a><br>
+        <b>Phone:</b> +963 993 333 222 <br>
+        <b>Date of Birth:</b> 15-10-1985 <br><br
+<label>Gender</label>
+<br>
+<input type="radio" name="option1" id="male" value="male">
+<label for="male"> Male</label><br>
+<input type="radio" name="option1"id="female" value="female" checked>
+<label for="female">Female</label><br>
 <hr>
+
+<fieldset>
+    <legend>Experiences and EDUCATION</legend>
+    <p>Dynamic and motivated professional with more than 4 years of experience in the humanitarian field, including project management, community mobilization, and capacity building. Proven ability to work effectively in multicultural environments and under pressure. Strong communication, organizational, and computer skills. Fluent in Arabic and English.</p>
 <h2>Experiences</h2>
 <p>
     <ol>
@@ -29,7 +51,7 @@
 
                 <li>Building and maintaining strategic relationships with community members and local authorities</li>
                 <li>Following up and assisting in Participatory Local Decision grant. </li>
-                <li>Handling relations with Realtime Aid ’s partners and developing new partnerships with more than 13 international and local organizations.     
+                <li>Handling relations with Realtime Aid partners and developing new partnerships with more than 13 international and local organizations.     
 	Receiving proposals from local partners.
 	</li>
                 <li>Managing the implementation of the Women Survey Group project  </li>
@@ -48,52 +70,78 @@
 </ol>
 </p>
     </p>
-    <p>
-        <h2>Courses</h2>
-        <Table border="1" style="width: 100%;height: 100;">
-            <tr>
-            <th>NO</th>
-            <th>Course</th>
-            <th>Year</th>
-            </tr>
-            <tr>
-                <td>1</td>
-                <td>TOT on Mainstreaming Gender Equality. </td>
-               <td>2024</td>
-            </tr>
-            <tr>
-                <td>2</td>
-                <td>Research Writing training </td>
-                <td>2024</td>
-            </tr>
-            <tr>
-                <td>3</td>
-                <td>Negotiations, conflict resolution and leadership course </td>
-                <td>2023</td>
-            </tr>
-            <tr>
-                <td>3</td>
-                <td>Financial management training</td>
-                <td>2022</td>
-            </tr>
-
-
-        </Table>
-    </p>
-    <p>
-        <h2>EDUCATION: </h2>
+    <h2>EDUCATION: </h2>
         <ul>
             <li>Master degree in<b> <em>Automatic control and automation engineer</em></b>, Aleppo University,2012.
             <li>Bachelor degree in computer engineer, Aleppo University, 2007.</li>   
 
 
         </ul>
-        <h2>LANGUAGES</h2>
-       <ul> 
-        <li>Arabic : Mother tongue</li>
+   
+</fieldset>
+<fieldset>
+    <legend>TRAININGS, COURSES, SKILLS AND LANGUAGES</legend>
 
-        <li>English : Very Good</li>
+ <h2>Skills</h2>
+    <ul>
+        <li>Computer skills: MS Office (Word, Excel, PowerPoint), Internet, Email, SPSS, Google Workspace, Zoom, Trello, Asana.</li>
+        <li>Languages: Arabic (native), English (fluent).</li>
+        <li>Soft skills: Communication, teamwork, problem-solving, time management, adaptability.</li>
+    </ul>
+    </p>
+    <p>
+        <h2>Courses and Trainings</h2>
+        <ul>
+            <li>Digital Peacebuilding Training, Realtime Aid, 7/2023.</li>
+            <li>Mobilization and Advocacy Training, Realtime Aid, 2/2024.</li>
+            <li>Community Participation Training, Capoeira4Refugees, 2019.</li>
+            <li>Project Management Training, Capoeira4Refugees, 2020.</li>
+            <li>Monitoring and Evaluation Training, Capoeira4Refugees, 2021.</li>
+        </ul>
+    </p>
+    <p>
+        <h2>Hobbies and Interests</h2>
+        <ul>
+            <li>Reading books on personal development and leadership.</li>
+            <li>Traveling and exploring new cultures.</li>
+            <li>Volunteering for community service projects.</li>
+            <li>Practicing yoga and meditation for relaxation and stress relief.</li>
+        </ul>
+    </p>
+    <p>
+</fieldset>
+ <p>
+   
+<label for="salary">Expected Salary:</label>
+<input type="range" name="salary" value="400" min="0"  max="1000"  step="500" >
+    </p>
+    <p>
+<form method="post" action="submit_form.php">
+  <h2>References </h2>  
+   <label for="reference 1">Reference 1</label> <br>
+  
+     <input type="text" name="reference1" id="reference 1" ><br><br>
+      <label for="email">Email</label> <br>
+     <input type="email" name="email" id="email"  placeholder="someone@gmail.com" required="on"><br><br>
+    <label for="phone_number">Phone_Number</label><br>
+    <input type="tel" name="phone_number" id="phone_number" placeholder="+963 9xxxxxxxx" pattern="+[0-9]{3} [0-9]{9}" required="on"><br><br>
+    <label for=" recommendation_letter">Please upload/submit your recommendation letter</label><br>
+    <textarea name="recommendation_letter" id="recommendation_letter" rows="4" cols="50" placeholder="Write your recommendation letter here..."></textarea><br><br>
+    <label for="recommendation">Recommendation_File</label>
+    <input type="file" id="recommendation" name="recommendation" accept=".pdf,.doc,.docx"><br><br>
+     Reference 2<br><br>
+     <input type="text" name="reference2" > <br><br>
+     <label for="email">Email</label> <br>
+     <input type="email" name="email" id="email"  placeholder="someone@gmail.com" required="on"><br><br>
+    <label for="phone_number">Phone_Number</label><br>
+    <input type="tel" name="phone_number" id="phone_number" placeholder="+963 9xxxxxxxx" pattern="+[0-9]{3} [0-9]{9}" required="on"><br><br>
+    <br>
+    <br>
+    <input type="submit" value="Submit"><br><br>    
+    <input type="reset" value="Reset">  
 
-</ul>
+</form>
+       <button type="button"  play <img src="floder.jpg" alt="floder" width="20" height="20">Download CV</button>
+
     </p>
 </body>
